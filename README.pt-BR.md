@@ -100,7 +100,7 @@ As medidas são em **pt**, a menos que `units` diga `mm`, `cm`, `in` ou `px`; `x
 
 ## Requisitos
 
-- **DesignCraft** com `designcraft-cli` (testado com **0.5.0**); veja [Plataformas](#plataformas)
+- **DesignCraft** com `designcraft-cli` (testado com **0.22.0**); veja [Plataformas](#plataformas)
 - Node.js ≥ 20 (incluído no Claude Desktop para instalações `.mcpb`)
 
 ## Instalação
@@ -175,7 +175,7 @@ npm run pack:codex  # zip de plugin para o Codex
 Teste de Linux no Docker (descompacte antes `designcraft-<versão>-linux-x86_64.tar.gz`):
 
 ```bash
-docker run --rm -v "$PWD:/work:ro" -v "/caminho/para/designcraft-0.5.0-linux-x86_64:/opt/designcraft:ro" -e DESIGNCRAFT_DIR=/opt/designcraft -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
+docker run --rm -v "$PWD:/work:ro" -v "/caminho/para/designcraft-0.22.0-linux-x86_64:/opt/designcraft:ro" -e DESIGNCRAFT_DIR=/opt/designcraft -w /work node:22-bookworm bash -c "apt-get update && apt-get install -y libxkbcommon0 libvulkan1 libegl1 mesa-vulkan-drivers libasound2 fontconfig && node scripts/e2e.mjs"
 ```
 
 ## Licença
