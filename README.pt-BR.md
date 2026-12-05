@@ -29,7 +29,7 @@ Irmão de [effectcraft-mcp-server](https://github.com/jhonsu01/effectcraft-mcp-s
 
 | SO | Pacote do DesignCraft a instalar | Onde o servidor o encontra (sem configuração) | Status |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86, arm64) | MSI ou zip portátil | `C:\Program Files\DesignCraft`, `%LOCALAPPDATA%\Programs\DesignCraft`, `PATH` | ✅ Verificado (Windows 11) |
+| **Windows** 10/11 (x64, x86, arm64) | MSI ou zip portátil | `C:\Program Files\DesignCraft`, `C:\Program Files\ArtCraft\DesignCraft`, `%LOCALAPPDATA%\Programs\DesignCraft`, `PATH` | ✅ Verificado (Windows 11) |
 | **Linux** (x86_64, aarch64) | `.deb`, `.rpm` ou `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/designcraft/bin`, `~/.local/bin`, `PATH` | ✅ Verificado (Debian 12, sem interface) |
 | **macOS** 11+ (Apple silicon e Intel) | `.dmg` (o app) **mais** `designcraft-cli-<versão>-macos-universal.zip` | `/Applications/DesignCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Suportado, ainda não testado em um Mac |
 

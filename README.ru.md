@@ -29,7 +29,7 @@
 
 | ОС | Какой пакет DesignCraft установить | Где сервер его находит (без настройки) | Статус |
 | --- | --- | --- | --- |
-| **Windows** 10/11 (x64, x86, arm64) | MSI или переносной zip | `C:\Program Files\DesignCraft`, `%LOCALAPPDATA%\Programs\DesignCraft`, `PATH` | ✅ Проверено (Windows 11) |
+| **Windows** 10/11 (x64, x86, arm64) | MSI или переносной zip | `C:\Program Files\DesignCraft`, `C:\Program Files\ArtCraft\DesignCraft`, `%LOCALAPPDATA%\Programs\DesignCraft`, `PATH` | ✅ Проверено (Windows 11) |
 | **Linux** (x86_64, aarch64) | `.deb`, `.rpm` или `.tar.gz` | `/usr/bin`, `/usr/local/bin`, `/opt/designcraft/bin`, `~/.local/bin`, `PATH` | ✅ Проверено (Debian 12, без графики) |
 | **macOS** 11+ (Apple silicon и Intel) | `.dmg` (приложение) **плюс** `designcraft-cli-<версия>-macos-universal.zip` | `/Applications/DesignCraft.app`, `/usr/local/bin`, `/opt/homebrew/bin`, `~/.local/bin`, `~/bin`, `PATH` | 🟡 Поддерживается, на Mac ещё не проверено |
 
